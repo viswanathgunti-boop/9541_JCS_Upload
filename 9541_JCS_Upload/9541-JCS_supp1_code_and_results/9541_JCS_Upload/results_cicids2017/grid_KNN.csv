@@ -1,0 +1,4 @@
+model,params,val_f1
+KNN,"{""n_neighbors"": 3}",0.9910633337650563
+KNN,"{""n_neighbors"": 5}",0.9903038138332256
+KNN,"{""n_neighbors"": 7}",0.9896614112173688

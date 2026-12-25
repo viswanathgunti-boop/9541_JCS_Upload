@@ -1,0 +1,4 @@
+model,params,val_f1
+Decision Tree,"{""max_depth"": 10}",0.9890393294648614
+Decision Tree,"{""max_depth"": 20}",0.9971465629053178
+Decision Tree,"{""max_depth"": null}",0.9972759112725386

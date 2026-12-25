@@ -1,0 +1,11 @@
+   rank                  feature  mean_abs_shap  share_of_total
+0     1         Destination Port       0.066055        0.113592
+1     2   Init_Win_bytes_forward       0.031479        0.054133
+2     3  Init_Win_bytes_backward       0.029594        0.050891
+3     4    Bwd Packet Length Min       0.026760        0.046018
+4     5        Min Packet Length       0.023558        0.040512
+5     6             Flow IAT Max       0.019055        0.032768
+6     7     min_seg_size_forward       0.018710        0.032175
+7     8             Fwd IAT Mean       0.017177        0.029539
+8     9              Fwd IAT Max       0.013854        0.023825
+9    10            Flow IAT Mean       0.013467        0.023158

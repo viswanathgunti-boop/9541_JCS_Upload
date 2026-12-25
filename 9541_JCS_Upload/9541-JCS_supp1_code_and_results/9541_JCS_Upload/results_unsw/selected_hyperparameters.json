@@ -1,0 +1,15 @@
+{
+  "Random Forest": {
+    "n_estimators": 200,
+    "max_depth": 30
+  },
+  "Decision Tree": {
+    "max_depth": 20
+  },
+  "Linear SVM": {
+    "C": 10.0
+  },
+  "KNN": {
+    "n_neighbors": 7
+  }
+}

@@ -1,0 +1,7 @@
+model,params,val_f1
+Random Forest,"{""n_estimators"": 100, ""max_depth"": 10}",0.9945553539019963
+Random Forest,"{""n_estimators"": 100, ""max_depth"": 20}",0.997532787949617
+Random Forest,"{""n_estimators"": 100, ""max_depth"": 30}",0.997532787949617
+Random Forest,"{""n_estimators"": 200, ""max_depth"": 10}",0.9949422902347296
+Random Forest,"{""n_estimators"": 200, ""max_depth"": 20}",0.9976623376623377
+Random Forest,"{""n_estimators"": 200, ""max_depth"": 30}",0.9976623376623377

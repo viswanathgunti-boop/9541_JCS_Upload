@@ -1,0 +1,4 @@
+comparison,n_pairs,mean_f1_diff,rf_better_in,wilcoxon_p
+RF vs Decision Tree,10,0.01856950915893687,10,0.001953125
+RF vs Linear SVM,10,0.06559531271709759,10,0.001953125
+RF vs KNN,3,0.05321249932642691,3,

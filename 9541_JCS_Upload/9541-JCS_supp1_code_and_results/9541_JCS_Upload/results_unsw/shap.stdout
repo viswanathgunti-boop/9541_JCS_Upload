@@ -1,0 +1,11 @@
+   rank         feature  mean_abs_shap  share_of_total
+0     1            sttl       0.114268        0.197705
+1     2    ct_state_ttl       0.077685        0.134409
+2     3            dttl       0.060789        0.105177
+3     4  ct_dst_src_ltm       0.040004        0.069214
+4     5      ct_srv_dst       0.024736        0.042798
+5     6         service       0.019927        0.034478
+6     7           dload       0.019857        0.034357
+7     8           smean       0.017465        0.030218
+8     9          sbytes       0.015707        0.027176
+9    10          synack       0.014598        0.025257

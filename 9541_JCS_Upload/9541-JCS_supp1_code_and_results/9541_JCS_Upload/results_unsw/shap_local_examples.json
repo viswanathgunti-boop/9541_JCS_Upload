@@ -1,0 +1,98 @@
+[
+  {
+    "case": "detected attack",
+    "true_label": 1,
+    "p_attack": 0.6833587068232654,
+    "top_features": [
+      {
+        "feature": "sttl",
+        "shap": 0.12182207107602547,
+        "scaled_value": 1.05971004579993
+      },
+      {
+        "feature": "ct_state_ttl",
+        "shap": 0.06351661145309409,
+        "scaled_value": 1.2087181208719
+      },
+      {
+        "feature": "ct_src_ltm",
+        "shap": 0.030991197106303003,
+        "scaled_value": 0.23670220313146048
+      },
+      {
+        "feature": "ct_dst_src_ltm",
+        "shap": -0.030541437122443105,
+        "scaled_value": 0.6516008201060253
+      },
+      {
+        "feature": "service",
+        "shap": -0.026784476807723105,
+        "scaled_value": -0.6815091171460625
+      }
+    ]
+  },
+  {
+    "case": "detected normal",
+    "true_label": 0,
+    "p_attack": 0.0,
+    "top_features": [
+      {
+        "feature": "sttl",
+        "shap": -0.16934759249484116,
+        "scaled_value": -1.019617891846199
+      },
+      {
+        "feature": "ct_state_ttl",
+        "shap": -0.14673465632643473,
+        "scaled_value": -0.9314703493505676
+      },
+      {
+        "feature": "dttl",
+        "shap": -0.08336449699603633,
+        "scaled_value": -0.8964981020721945
+      },
+      {
+        "feature": "ackdat",
+        "shap": -0.028768455944425522,
+        "scaled_value": -0.6574979248524176
+      },
+      {
+        "feature": "tcprtt",
+        "shap": -0.028637026958250756,
+        "scaled_value": -0.6602304796340254
+      }
+    ]
+  },
+  {
+    "case": "missed attack",
+    "true_label": 1,
+    "p_attack": 0.3976562826209157,
+    "top_features": [
+      {
+        "feature": "sttl",
+        "shap": 0.08526354115699876,
+        "scaled_value": 1.05971004579993
+      },
+      {
+        "feature": "ct_dst_src_ltm",
+        "shap": -0.0786776399849275,
+        "scaled_value": 0.02261118168331692
+      },
+      {
+        "feature": "dttl",
+        "shap": 0.05548762158423914,
+        "scaled_value": 1.026305531143317
+      },
+      {
+        "feature": "ct_srv_dst",
+        "shap": -0.04158860422371733,
+        "scaled_value": -0.303886961425122
+      },
+      {
+        "feature": "ct_state_ttl",
+        "shap": 0.03181815213553317,
+        "scaled_value": 0.13862388576066617
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "dataset": "unsw-nb15",
+  "records": 153684,
+  "features": 42,
+  "attack_share": 0.442713620155644,
+  "hardware": {
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "cpu_count": 2,
+    "ram_gb": 7.8,
+    "processor": "x86_64"
+  }
+}

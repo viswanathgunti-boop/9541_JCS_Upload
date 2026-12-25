@@ -1,0 +1,66 @@
+[
+  {
+    "case": "detected attack",
+    "true_label": 1,
+    "p_attack": 0.9984978470070993,
+    "top_features": [
+      {
+        "feature": "Destination Port",
+        "shap": 0.05972631398418172,
+        "scaled_value": -0.33993348329057527
+      },
+      {
+        "feature": "Init_Win_bytes_forward",
+        "shap": 0.028037736318695203,
+        "scaled_value": -0.8346810214417486
+      },
+      {
+        "feature": "Bwd Packets/s",
+        "shap": 0.021712412774487065,
+        "scaled_value": -0.1787489478178021
+      },
+      {
+        "feature": "Fwd IAT Mean",
+        "shap": 0.021309651330824533,
+        "scaled_value": -0.2298898778312715
+      },
+      {
+        "feature": "Bwd Packet Length Min",
+        "shap": 0.020418926049465595,
+        "scaled_value": -0.38611010994639455
+      }
+    ]
+  },
+  {
+    "case": "detected normal",
+    "true_label": 0,
+    "p_attack": 0.0,
+    "top_features": [
+      {
+        "feature": "Bwd Packet Length Min",
+        "shap": -0.11798620563873989,
+        "scaled_value": 0.8149850269992178
+      },
+      {
+        "feature": "Init_Win_bytes_forward",
+        "shap": -0.10284422772136782,
+        "scaled_value": -0.8518355017119876
+      },
+      {
+        "feature": "Min Packet Length",
+        "shap": -0.08002997890596979,
+        "scaled_value": 1.2961006160978217
+      },
+      {
+        "feature": "Fwd Packet Length Min",
+        "shap": -0.0491606494414385,
+        "scaled_value": 0.5059195234142703
+      },
+      {
+        "feature": "Fwd Header Length.1",
+        "shap": -0.030717532448467533,
+        "scaled_value": -0.09514819461319775
+      }
+    ]
+  }
+]
